@@ -8,27 +8,28 @@ console.log(typeof age);
 
 let result = true;
 console.log(result);
-console.log();
+console.log(typeof result);
 
 let x = null;
 console.log(x);
-typeof x;
+console.log(typeof x);
 
 let y;
 console.log(y);
-typeof y;
+console.log(typeof y);
 
 let num = BigInt("123");
 console.log(num);
-typeof num;
+console.log(typeof num);
 
 let sym = Symbol("Hello!");
 console.log(sym);
-typeof sym;
+console.log(typeof sym);
 
 const pi = 3.14;
 //Constant values cannot be redefined.
 console.log(pi);
+console.log(typeof pi);
 
 {
 	let x = 5;

@@ -1,16 +1,20 @@
-const student = {
+const cadet = {
 	appt: "SCC",
 	name: "Amit Poonia",
+	course: 149,
+	sports: ["Volleyball, Basketball, Hockey"],
 	cgpa: 7.5
 }
-console.log(student);
-console.log(typeof student);
-console.log(student.appt);
-console.log(student["name"]);
-console.log(typeof student.name);
+console.log(cadet);
+console.log(typeof cadet);
+console.log(cadet.appt);
+console.log(cadet["name"]);
+console.log(typeof cadet.name);
+console.log(typeof cadet.course);
+console.log(typeof cadet.sports);
 
-student["appt"]="DCC";
-student.name = "Gopal Balyan";
-student.cgpa = 8.5;
-console.log(student);
+cadet["appt"]="DCC";
+cadet.name = "Gopal Balyan";
+cadet.cgpa = 8.5;
+console.log(cadet);
 
