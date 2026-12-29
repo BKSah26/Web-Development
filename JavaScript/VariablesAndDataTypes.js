@@ -1,14 +1,14 @@
 let name = "Tony Stark";
 console.log(name);
-typeof name;
+console.log(typeof name);
 
 let age = 24;
 console.log(age);
-typeof age;
+console.log(typeof age);
 
 let result = true;
 console.log(result);
-typeof result;
+console.log();
 
 let x = null;
 console.log(x);
